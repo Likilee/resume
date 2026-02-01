@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    },
+    "craft": {
+      "type": "http",
+      "url": "https://mcp.craft.do/links/JmZzbfLUKtN/mcp"
+  }
+  }
+}
